@@ -18,8 +18,8 @@
 	"devDependencies": {
 		"@faker-js/faker": "^8.0.2",
 		"@playwright/test": "^1.36.1",
-		"@sveltejs/adapter-auto": "^2.1.0",
-		"@sveltejs/kit": "^1.22.3",
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/kit": "^2.57.0",
 		"@typescript-eslint/eslint-plugin": "^6.0.0",
 		"@typescript-eslint/parser": "^6.0.0",
 		"autoprefixer": "^10.4.14",
@@ -40,7 +40,7 @@
 		"tslib": "^2.6.0",
 		"turbo": "^1.10.7",
 		"typescript": "^5.1.6",
-		"vite": "^4.4.4"
+		"vite": "^8.0.7"
 	},
 	"type": "module",
 	"dependencies": {
